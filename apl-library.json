@@ -1,20 +1,20 @@
 {
-  "name": "dataexplorebetter",
-  "package": "dataExploreBetter",
-  "version": "1.0.0",
-  "title": "مكتبة dataexplorebetter — مكتبة dataExploreBetter للغة APL للغة APL",
-  "description": "مكتبة dataExploreBetter للغة APL. كلمات عربية للغة APL تلف حزمة dataExploreBetter.",
-  "entry": "dataexplorebetter_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dataExploreBetter"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dataexplorebetter"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dataexplorebetter"
+ "name": "dataexplorebetter",
+ "package": "dataExploreBetter",
+ "version": "1.0.0",
+ "title": "مكتبة dataexplorebetter للغة APL",
+ "description": "مكتبة dataExploreBetter للغة APL. كلمات عربية للغة APL تلف حزمة dataExploreBetter.",
+ "entry": "dataexplorebetter_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dataExploreBetter"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dataexplorebetter"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dataexplorebetter"
 }
