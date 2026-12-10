@@ -3,7 +3,7 @@
  "package": "dataExploreBetter",
  "version": "1.0.0",
  "title": "مكتبة dataexplorebetter للغة APL",
- "description": "مكتبة dataExploreBetter للغة APL. كلمات عربية للغة APL تلف حزمة dataExploreBetter.",
+ "description": "تصفّح مجموعات البيانات بصريًا بأسماء عربية: بناء المستكشف وعرض البيانات.",
  "entry": "dataexplorebetter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
